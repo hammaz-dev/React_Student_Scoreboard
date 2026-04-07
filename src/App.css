@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #020617;
+  color: #e2e8f0;
+}
+
+/* HEADER */
+.header {
+  text-align: center;
+  padding: 20px;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  color: #fff;
+}
+
+.header span {
+  color: #00f5d4;
+  text-shadow: 0 0 10px #00f5d4;
+}
+
+/* FORM */
+.form {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin: 20px;
+}
+
+.form input {
+  padding: 10px;
+  background: #0f172a;
+  border: 1px solid #00f5d4;
+  color: white;
+}
+
+.form button {
+  background: #00f5d4;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* STATS */
+.stats {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px;
+}
+
+.stats div {
+  background: #020617;
+  border: 1px solid #00f5d4;
+  padding: 15px;
+  width: 120px;
+  text-align: center;
+}
+
+.stats span {
+  display: block;
+  color: #00f5d4;
+  font-size: 20px;
+}
+
+/* TABLE */
+.table {
+  width: 90%;
+  margin: auto;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  border: 1px solid #0f172a;
+  padding: 12px;
+  text-align: center;
+}
+
+.table th {
+  color: #00f5d4;
+}
+
+/* STATUS */
+.pass {
+  color: #00ff88;
+  border: 1px solid #00ff88;
+  padding: 4px 8px;
+}
+
+.fail {
+  color: red;
+  border: 1px solid red;
+  padding: 4px 8px;
+}
+
+/* UPDATE */
+td input {
+  width: 50px;
+  background: #020617;
+  border: 1px solid #00f5d4;
+  color: white;
+}
+
+td button {
+  margin-left: 5px;
+  background: transparent;
+  border: 1px solid #00f5d4;
+  color: #00f5d4;
+  padding: 5px 10px;
+  cursor: pointer;
+}
